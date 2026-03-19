@@ -42,9 +42,9 @@ public class BaseClass {
 			break;
 		}
 		case "edge":{
-			WebDriverManager.edgedriver().setup();
-			driver = new EdgeDriver();
-			break;
+//			WebDriverManager.edgedriver().setup();
+//			driver = new EdgeDriver();
+//			break;
 		}
 		case "firefox":{
 			WebDriverManager.firefoxdriver().setup();
@@ -169,10 +169,7 @@ public class BaseClass {
 
 	//Alert
 
-	//alert.accept();
-	//alert.dismiss();
-	//alert.sendKeys("text");
-	//alert.getText();
+
 
 
 	public void switchToAlert() {
